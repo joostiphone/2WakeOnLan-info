@@ -11,7 +11,11 @@ developer cannot see your devices.
 - The app sends wake-up signals to the network you are on and to the addresses
   you enter, and connects to those addresses to see whether a device is on. It
   makes no other connections.
-- You delete your data by deleting the devices in the app.
+- If you connect Home Assistant, the app keeps its address and access token in
+  the keychain of that iPhone or iPad and does not sync them. To wake a device,
+  it sends the MAC address to your own Home Assistant. Disconnect in the app's
+  settings to delete them.
+- You delete your devices by deleting them in the app.
 
 # Privacybeleid van 2WakeOnLan
 
@@ -25,4 +29,8 @@ trackers, en de ontwikkelaar kan je apparaten niet zien.
 - De app stuurt weksignalen naar het netwerk waarop je zit en naar de adressen
   die je zelf invoert, en maakt verbinding met die adressen om te zien of een
   apparaat aanstaat. Andere verbindingen maakt de app niet.
-- Je verwijdert je gegevens door de apparaten in de app te verwijderen.
+- Koppel je Home Assistant, dan bewaart de app het adres en toegangstoken in de
+  sleutelhanger van die iPhone of iPad, zonder ze te synchroniseren. Om een
+  apparaat te wekken stuurt de app het MAC-adres naar je eigen Home Assistant.
+  Je wist ze door in de instellingen van de app de verbinding te verbreken.
+- Je verwijdert je apparaten door ze in de app te verwijderen.
