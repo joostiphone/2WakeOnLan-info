@@ -5,3 +5,4 @@ en iPad.
 
 - [Support](SUPPORT.md)
 - [Privacy policy / Privacybeleid](PRIVACY.md)
+- [Helper for a Raspberry Pi / Hulpprogramma voor een Raspberry Pi](helper/README.md)

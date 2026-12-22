@@ -18,6 +18,11 @@ Turn on 2WakeOnLan in Settings → Privacy & Security → Local Network.
 Check the address. A firewall can block the check; in that case set "Port for
 the Status" to a port that is open.
 
+**Can I wake devices away from home?**
+Yes, with a computer at home that is always on: Home Assistant, a Raspberry Pi,
+a NAS, or a webhook in Homey or Node-RED. Set it up under Settings → Wake From
+Anywhere. For a Raspberry Pi there is also a [small helper program](helper/README.md).
+
 # 2WakeOnLan: hulp
 
 Vragen, problemen of ideeën? Mail naar **hello@2secret.app** met "2WakeOnLan" in
@@ -35,3 +40,9 @@ Zet 2WakeOnLan aan bij Instellingen → Privacy en beveiliging → Lokaal netwer
 **Er staat "Niet bereikbaar", maar het apparaat staat aan.**
 Controleer het adres. Een firewall kan de controle tegenhouden; stel dan bij
 "Poort voor de status" een poort in die openstaat.
+
+**Kan ik apparaten ook buitenshuis wekken?**
+Ja, met een computer thuis die altijd aanstaat: Home Assistant, een Raspberry
+Pi, een NAS, of een webhook in Homey of Node-RED. Stel dat in bij Instellingen →
+Overal vandaan wekken. Voor een Raspberry Pi is er ook een
+[klein hulpprogramma](helper/README.md).

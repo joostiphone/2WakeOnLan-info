@@ -11,10 +11,11 @@ developer cannot see your devices.
 - The app sends wake-up signals to the network you are on and to the addresses
   you enter, and connects to those addresses to see whether a device is on. It
   makes no other connections.
-- If you connect Home Assistant, the app keeps its address and access token in
-  the keychain of that iPhone or iPad and does not sync them. To wake a device,
-  it sends the MAC address to your own Home Assistant. Disconnect in the app's
-  settings to delete them.
+- If you let your own computer at home send the signal (Home Assistant, a
+  Raspberry Pi, a NAS or a webhook), the app keeps its address and the token,
+  password or key in the keychain of that iPhone or iPad and does not sync
+  them. To wake a device, it sends the MAC address to that computer, and to a
+  webhook also the name. Disconnect in the app's settings to delete them.
 - You delete your devices by deleting them in the app.
 
 # Privacybeleid van 2WakeOnLan
@@ -29,8 +30,10 @@ trackers, en de ontwikkelaar kan je apparaten niet zien.
 - De app stuurt weksignalen naar het netwerk waarop je zit en naar de adressen
   die je zelf invoert, en maakt verbinding met die adressen om te zien of een
   apparaat aanstaat. Andere verbindingen maakt de app niet.
-- Koppel je Home Assistant, dan bewaart de app het adres en toegangstoken in de
-  sleutelhanger van die iPhone of iPad, zonder ze te synchroniseren. Om een
-  apparaat te wekken stuurt de app het MAC-adres naar je eigen Home Assistant.
-  Je wist ze door in de instellingen van de app de verbinding te verbreken.
+- Laat je een eigen computer thuis het signaal versturen (Home Assistant, een
+  Raspberry Pi, een NAS of een webhook), dan bewaart de app het adres en het
+  token, wachtwoord of de sleutel in de sleutelhanger van die iPhone of iPad,
+  zonder ze te synchroniseren. Om een apparaat te wekken stuurt de app het
+  MAC-adres naar die computer, en naar een webhook ook de naam. Je wist ze door
+  in de instellingen van de app de verbinding te verbreken.
 - Je verwijdert je apparaten door ze in de app te verwijderen.
