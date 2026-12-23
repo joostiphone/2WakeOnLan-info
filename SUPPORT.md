@@ -8,7 +8,7 @@ device you want to wake.
 
 **My device does not wake up.**
 Turn on Wake-on-LAN in the BIOS and in the operating system. The app explains
-how under Settings → Getting Wake-on-LAN to Work. Use a network cable, and make
+how on the Help tab. Use a network cable, and make
 sure your iPhone or iPad is on the same network.
 
 **The app is not allowed to send on my network.**
@@ -24,7 +24,7 @@ a NAS, or a webhook in Homey or Node-RED. Set it up under Settings → Wake From
 Anywhere. For a Raspberry Pi there is also a [small helper program](helper/README.md).
 
 **How does the help per model work?**
-Go to Settings → Getting Wake-on-LAN to Work → Help for Your Model and search
+Open the Help tab, tap Help for Your Model and search
 for your motherboard, PC, NUC or server. Searching is free. Opening the steps of
 a model costs 1 credit; one purchase has 5. A model you opened stays free with
 that purchase. Is your model not there? Then do not buy; the general explanation
@@ -43,7 +43,7 @@ wekken.
 
 **Mijn apparaat wordt niet wakker.**
 Zet Wake-on-LAN aan in het BIOS en in het besturingssysteem. De app legt dat
-uit bij Instellingen → Wake-on-LAN werkend krijgen. Gebruik een netwerkkabel,
+uit op het tabblad Hulp. Gebruik een netwerkkabel,
 en zorg dat je iPhone of iPad op hetzelfde netwerk zit.
 
 **De app mag niet verzenden op mijn netwerk.**
@@ -60,7 +60,7 @@ Overal vandaan wekken. Voor een Raspberry Pi is er ook een
 [klein hulpprogramma](helper/README.md).
 
 **Hoe werkt de hulp per model?**
-Ga naar Instellingen → Wake-on-LAN werkend krijgen → Hulp voor jouw model en zoek
+Open het tabblad Hulp, tik op Hulp voor jouw model en zoek
 je moederbord, pc, NUC of server. Zoeken is gratis. De stappen van een model
 openen kost 1 credit; één aankoop heeft er 5. Een model dat je hebt geopend,
 blijft gratis met die aankoop. Staat je model er niet bij? Koop dan niets; de
