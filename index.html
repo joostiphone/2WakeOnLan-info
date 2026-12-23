@@ -40,6 +40,33 @@
 <p class="try">Go ahead, wake them up. It goes a little faster here.</p>
 </div></div></div></header>
 <main id="main">
+<section id="away"><div class="wrap"><h2>On the road, and your PC at home still wakes up</h2><p class="lead">A sleeping computer only hears a signal from its own network. Do you have something at home that is always on? Then the app lets that send the signal. You set it up once, for all your devices.</p>
+<ol class="path"><li><h3>You, anywhere</h3><p>Tap in the app, on 5G or on another Wi-Fi network.</p></li>
+<li class="to" aria-hidden="true"><svg viewBox="0 0 52 24"><path d="M2 12h46M39 3l9 9-9 9"/></svg></li>
+<li class="hub"><h3>Your helper at home</h3><p>Is always on, and sends the wake-up signal on your own network.</p></li>
+<li class="to" aria-hidden="true"><svg viewBox="0 0 52 24"><path d="M2 12h46M39 3l9 9-9 9"/></svg></li>
+<li><h3>Your computer</h3><p>Gets the signal at home and starts.</p></li></ol>
+<div class="ways"><div class="tabs" role="tablist" aria-label="What do you have at home?">
+<button type="button" role="tab" id="tab-ha" aria-controls="way-ha" style="--tint:linear-gradient(135deg,var(--ocean))"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9H4z"/><path d="M12 20v-7M12 15l-3-2M12 13l3-2"/></svg><span><strong>Home Assistant</strong><small>With an access token</small></span></button>
+<button type="button" role="tab" id="tab-pi" aria-controls="way-pi" style="--tint:linear-gradient(135deg,var(--sunset))"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2.5"/><path d="M9.5 3v3M14.5 3v3M9.5 18v3M14.5 18v3M3 9.5h3M3 14.5h3M18 9.5h3M18 14.5h3"/></svg><span><strong>Raspberry Pi</strong><small>With SSH or our small helper</small></span></button>
+<button type="button" role="tab" id="tab-nas" aria-controls="way-nas" style="--tint:linear-gradient(135deg,var(--forest))"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01"/></svg><span><strong>NAS or server</strong><small>With SSH</small></span></button>
+<button type="button" role="tab" id="tab-hook" aria-controls="way-hook" style="--tint:linear-gradient(135deg,var(--violet))"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 .4l3-3a4 4 0 0 0-5.700-5.700l-1.300 1.300M14 10a4 4 0 0 0-6-.4l-3 3a4 4 0 0 0 5.700 5.700l1.300-1.300"/></svg><span><strong>Homey, Node-RED and more</strong><small>With a webhook</small></span></button>
+</div><div class="panels">
+<div role="tabpanel" id="way-ha" aria-labelledby="tab-ha" style="--tint:linear-gradient(135deg,var(--ocean))"><h3>Home Assistant wakes your PC</h3><ol><li>Turn on the Wake on LAN integration in Home Assistant.</li><li>Create an access token in your Home Assistant profile.</li><li>Enter the address and the token in the app. It checks both at once.</li></ol><p>Is your Home Assistant reachable away from home? Then waking works there too.</p></div>
+<div role="tabpanel" id="way-pi" aria-labelledby="tab-pi" style="--tint:linear-gradient(135deg,var(--sunset))"><h3>A Raspberry Pi is enough</h3><ol><li>Let the app sign in with SSH, or install our <a href="https://github.com/joostiphone/2WakeOnLan-info/tree/main/helper">small open helper</a>.</li><li>With SSH, the app makes a key and gives you one command to run. No password needed after that.</li><li>Tap to wake. The Raspberry Pi sends the signal.</li></ol><p>Away from home, use a VPN such as Tailscale. You do not have to open anything on your router.</p></div>
+<div role="tabpanel" id="way-nas" aria-labelledby="tab-nas" style="--tint:linear-gradient(135deg,var(--forest))"><h3>Your NAS is on anyway</h3><ol><li>Turn on SSH on your NAS or Linux server.</li><li>Enter the address and user name, and sign in with a key or a password.</li><li>The app finds a way to send the signal, or you enter a command of your own.</li></ol><p>It needs Python 3, wakeonlan or etherwake. Away from home, use a VPN such as Tailscale.</p></div>
+<div role="tabpanel" id="way-hook" aria-labelledby="tab-hook" style="--tint:linear-gradient(135deg,var(--violet))"><h3>Anything that has a webhook</h3><ol><li>Make a flow that starts with a webhook and sends a Wake-on-LAN signal.</li><li>Enter its web address in the app.</li><li>The app sends along which device to wake, so one flow is enough for all of them.</li></ol><p>Also for openHAB, n8n and others.</p></div>
+</div></div>
+<p class="fineprint">All of this is free. Addresses, tokens and passwords stay in your own keychain. With iCloud they are also on your other iPhone or iPad, encrypted end to end.</p></div></section>
+<section class="finder" id="model"><div class="wrap row"><div class="text"><h2>Which BIOS setting? Look up your own computer</h2><p class="lead">The hardest part of Wake-on-LAN is finding the right setting, and every maker calls it something else. Search for your motherboard, PC, NUC or server and see exactly what to change.</p>
+<ul class="points"><li><strong>Searching is free.</strong> You see whether we have your model before you pay anything.</li><li><strong>Every step in order:</strong> the menu, the setting and the value, then Windows, Linux or macOS.</li><li><strong>One purchase opens 5 models.</strong> No subscription. The general explanation in the app stays free.</li></ul><p class="fineprint">The steps come from the maker's official manual of the model or its series. We did not test most of them ourselves, so we cannot promise that your computer wakes up.</p></div>
+<div class="demo"><div class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.500 4.500"/></svg><span>Demo B100</span></div>
+<div class="hit"><strong>Demo B100</strong><small>From the manual</small></div>
+<div class="steps">
+<div class="step"><span>1</span><div><h3>In the BIOS</h3><p class="crumbs"><em>Demo Menu</em><em>Sample Power</em></p><p class="setting"><span>Wake by Example</span><strong>On</strong></p></div></div>
+<div class="step"><span>2</span><div><h3>In Windows</h3><p>What to turn on for your network adapter.</p></div></div>
+<div class="step"><span>3</span><div><h3>On your network</h3><p>What to check on the cable and the router.</p></div></div></div>
+<p class="note">An example with an invented model.</p></div></div></section>
 <section><div class="wrap">
 <h2>A power button wherever you look</h2><p class="lead">You do not even have to open the app.</p>
 <ul class="places">
@@ -52,17 +79,9 @@
 <img class="phone" src="assets/waking-en.webp" width="660" height="1434" loading="lazy" alt="The app waits for a computer, with a bar that shows how far it is with starting."></div></section>
 <section style="padding-top:0"><div class="wrap row flip"><div class="text"><h2>Every device its own color</h2><p class="lead">Choose an icon and a color, so you find the right one at a glance. With iCloud your devices are the same on your iPhone and iPad.</p></div>
 <img class="phone" src="assets/list-en.webp" width="660" height="1434" loading="lazy" alt="The list of devices in the app, each with its own color, icon and power button."></div></section>
-<section style="padding-top:0"><div class="wrap"><h2>Also when you are not at home</h2><p class="lead">A sleeping computer only hears a signal from its own network. So let a computer that is always on pass it along.</p>
-<ol class="path"><li><h3>You, anywhere</h3><p>Tap in the app, on 5G or on another Wi-Fi network.</p></li>
-<li class="to" aria-hidden="true"><svg viewBox="0 0 52 24"><path d="M2 12h46M39 3l9 9-9 9"/></svg></li>
-<li><h3>Something that is always on</h3><p>Home Assistant, a Raspberry Pi, a NAS, or a webhook in Homey or Node-RED.</p></li>
-<li class="to" aria-hidden="true"><svg viewBox="0 0 52 24"><path d="M2 12h46M39 3l9 9-9 9"/></svg></li>
-<li><h3>Your computer</h3><p>Gets the signal at home and starts.</p></li></ol></div></section>
 <section class="free"><div class="wrap"><h2>Free, and nobody is watching</h2><p class="lead">Waking, widgets, Siri, iCloud and waking away from home cost nothing.</p>
 <ul><li><h3>No ads</h3><p>Not in the app and not on this page.</p></li><li><h3>No account</h3><p>Open the app, add a device, tap.</p></li><li><h3>No trackers</h3><p>We cannot see your devices. The <a href="privacy.html">privacy policy</a> says what the optional help keeps.</p></li></ul></div></section>
-<section><div class="wrap row"><div class="text"><h2>Stuck in the BIOS? There is help for your model</h2><p class="lead">Wake-on-LAN often has to be turned on first. The app explains that in general, for free. Would you rather have the steps for your own motherboard or computer? You can buy those.</p></div>
-<div class="text"><ul class="points" style="margin-top:0"><li>Search first, for free, whether we have your model.</li><li>See which menu, which setting and which value you need, and what to set in Windows, Linux or macOS.</li><li>One purchase opens 5 models. It is not a subscription.</li></ul><p class="fineprint">The steps come from the maker's official manual of the model or its series. We did not test most of them ourselves, so we cannot promise that your computer wakes up.</p></div></div></section>
-<section style="padding-top:0"><div class="wrap ask"><h2 style="margin-bottom:1.5rem">Good to know</h2>
+<section><div class="wrap ask"><h2 style="margin-bottom:1.5rem">Good to know</h2>
 <details open><summary>Does it work with my computer?</summary><p>The computer must support Wake-on-LAN and have it turned on. Most computers have it, but most only wake over a network cable, not over Wi-Fi.</p></details>
 <details><summary>What do I need?</summary><p>An iPhone or iPad with iOS or iPadOS 26 or later, and the MAC address of the computer. The app shows where to find it, and can read it from the screen with the camera.</p></details>
 <details><summary>Can I also turn a computer off?</summary><p>No. Wake-on-LAN can only turn a computer on.</p></details>

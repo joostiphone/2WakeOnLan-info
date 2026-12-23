@@ -24,3 +24,25 @@ room.querySelectorAll('.device').forEach((device, index) => {
     }, time);
   });
 });
+
+// One way at a time; without this script all of them show.
+const tabs = [...document.querySelectorAll('[role=tab]')];
+function choose(chosen) {
+  tabs.forEach((tab) => {
+    tab.setAttribute('aria-selected', tab === chosen);
+    tab.tabIndex = tab === chosen ? 0 : -1;
+    document.getElementById(tab.getAttribute('aria-controls')).hidden = tab !== chosen;
+  });
+}
+tabs.forEach((tab, index) => {
+  tab.addEventListener('click', () => choose(tab));
+  tab.addEventListener('keydown', (event) => {
+    const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[event.key];
+    if (!step) return;
+    event.preventDefault();
+    const next = tabs[(index + step + tabs.length) % tabs.length];
+    choose(next);
+    next.focus();
+  });
+});
+choose(tabs[0]);
