@@ -114,6 +114,10 @@ summary::after { content: "+"; position: absolute; right: .3rem; top: .8rem; fon
 details p { padding-bottom: 1.3rem; color: var(--soft); max-width: 42rem; }
 .points { margin: 1.5rem 0 0; padding-left: 1.2rem; color: var(--soft); } .points li + li { margin-top: .5rem; }
 .fineprint { margin-top: 1.25rem; font-size: 1rem; color: var(--soft); }
+.more .lead { color: #c9cdee !important; }
+.apps { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 2.5rem; }
+.apps a { display: flex; gap: 1.3rem; align-items: flex-start; color: #fff; text-decoration: none; background: #ffffff14; border: 1px solid #ffffff2e; border-radius: 30px; padding: 1.5rem; transition: background .2s; } .apps a:hover { background: #ffffff24; }
+.apps img { flex: none; width: 80px; height: 80px; border-radius: 18px; } .apps strong { display: block; font-size: 1.5rem; line-height: 1.2; font-weight: 800; margin-bottom: .3rem; } .apps b { display: block; margin-top: .7rem; text-decoration: underline; text-underline-offset: .2em; }
 footer { border-top: 1px solid var(--line); padding-block: 2.5rem 3rem; font-size: 1rem; color: var(--soft); }
 footer .wrap { display: flex; flex-wrap: wrap; gap: .75rem 2rem; } footer p { flex-basis: 100%; font-size: .92rem; }
 
@@ -125,7 +129,7 @@ article h3 { margin: 2.2rem 0 .35rem; } article p + p, article ul { margin-top: 
   .hero, .row { grid-template-columns: 1fr; } .row.flip .text { order: 0; }
   .places { grid-template-columns: 1fr 1fr; } .free ul { grid-template-columns: 1fr; }
   .path { grid-template-columns: 1fr; justify-items: stretch; } .path .to { justify-self: center; transform: rotate(90deg); padding: .6rem 0; }
-  .ways { grid-template-columns: 1fr; }
+  .ways, .apps { grid-template-columns: 1fr; }
   nav { gap: 1.1rem; }
 }
 @media (max-width: 460px) { .places li { min-height: 11.5rem; padding: 1.15rem; } .brand span { display: none; } .big .power { width: 6.4rem; height: 6.4rem; } }
