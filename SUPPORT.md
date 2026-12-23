@@ -23,6 +23,18 @@ Yes, with a computer at home that is always on: Home Assistant, a Raspberry Pi,
 a NAS, or a webhook in Homey or Node-RED. Set it up under Settings → Wake From
 Anywhere. For a Raspberry Pi there is also a [small helper program](helper/README.md).
 
+**How does the help per model work?**
+Go to Settings → Getting Wake-on-LAN to Work → Help for Your Model and search
+for your motherboard, PC, NUC or server. Searching is free. Opening the steps of
+a model costs 1 credit; one purchase has 5. A model you opened stays free with
+that purchase. Is your model not there? Then do not buy; the general explanation
+is free.
+
+**My credits are gone.**
+Open Help for Your Model → My Models and tap Restore Purchases. Use the same
+Apple Account as when you bought them. Still gone? Write to us with the order
+number from Apple. Apple handles refunds: <https://reportaproblem.apple.com>.
+
 # 2WakeOnLan: hulp
 
 Vragen, problemen of ideeën? Mail naar **hello@2secret.app** met "2WakeOnLan" in
@@ -46,3 +58,16 @@ Ja, met een computer thuis die altijd aanstaat: Home Assistant, een Raspberry
 Pi, een NAS, of een webhook in Homey of Node-RED. Stel dat in bij Instellingen →
 Overal vandaan wekken. Voor een Raspberry Pi is er ook een
 [klein hulpprogramma](helper/README.md).
+
+**Hoe werkt de hulp per model?**
+Ga naar Instellingen → Wake-on-LAN werkend krijgen → Hulp voor jouw model en zoek
+je moederbord, pc, NUC of server. Zoeken is gratis. De stappen van een model
+openen kost 1 credit; één aankoop heeft er 5. Een model dat je hebt geopend,
+blijft gratis met die aankoop. Staat je model er niet bij? Koop dan niets; de
+algemene uitleg is gratis.
+
+**Mijn credits zijn weg.**
+Open Hulp voor jouw model → Mijn modellen en tik op Herstel aankopen. Gebruik
+dezelfde Apple Account als bij de aankoop. Nog steeds weg? Mail ons met het
+bestelnummer van Apple. Terugbetalingen regelt Apple:
+<https://reportaproblem.apple.com>.
