@@ -128,7 +128,6 @@ h1 { font-size: clamp(2.4rem, 5.6vw, 4rem); max-width: 18ch; }
 .gets li:last-child { grid-column: 1 / -1; } .gets h2 { font-size: 2rem; } .gets small { font-size: 1rem; }
 .get { align-self: flex-start; margin-top: auto; padding: .8rem 1.4rem; border-radius: 99px; background: #fff; color: #14162b; font-weight: 800; text-decoration: none; }
 .gets pre { margin: 0; padding: 1rem 1.2rem; border-radius: 18px; background: #0a0a1466; font-size: .95rem; line-height: 1.7; overflow-x: auto; }
-span.get { background: #ffffff33; color: #fff; }
 .text .get { display: inline-block; margin-top: 1.75rem; background: linear-gradient(135deg, var(--violet)); color: #fff; }
 .shut { border-radius: 34px; padding: clamp(1.5rem, 3.5vw, 2.4rem); color: #fff; background: linear-gradient(135deg, var(--violet)); box-shadow: 0 40px 80px -40px #1b174d80; }
 .shut .name { font-size: 1.9rem; font-weight: 800; line-height: 1.2; }
@@ -148,5 +147,6 @@ article h3 { margin: 2.2rem 0 .35rem; } article p + p, article ul { margin-top: 
   .ways, .apps, .gets { grid-template-columns: 1fr; }
   nav { gap: 1.1rem; }
 }
-@media (max-width: 460px) { .places li { min-height: 11.5rem; padding: 1.15rem; } .brand span { display: none; } .big .power { width: 6.4rem; height: 6.4rem; } }
+nav a { white-space: nowrap; }
+@media (max-width: 460px) { nav { gap: .85rem; font-size: .95rem; } .places li { min-height: 11.5rem; padding: 1.15rem; } .brand span { display: none; } .big .power { width: 6.4rem; height: 6.4rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .light, .device { transition: none; } }

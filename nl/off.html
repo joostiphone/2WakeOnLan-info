@@ -21,11 +21,13 @@
 <a href="off.html">Uitzetten</a><a href="support.html">Hulp</a><a href="privacy.html">Privacy</a><a href="../off.html" hreflang="en" lang="en">English</a></nav>
 </div></div>
 <main id="main">
-<section><div class="wrap"><h1>Zet je computer ook uit met je iPhone of iPad</h1><p class="lead">Wake-on-LAN kan een computer alleen aanzetten. Installeer dit kleine, gratis hulpprogramma op de computer, en de app kan hem ook uitzetten, opnieuw opstarten of laten slapen.</p>
+<section><div class="wrap"><h1>Zet je computer ook uit met je iPhone of iPad</h1><p class="lead">Wake-on-LAN kan een computer alleen aanzetten. Installeer dit kleine, gratis hulpprogramma op de computer, en de app kan hem ook uitzetten, opnieuw opstarten of laten slapen. Je hebt er versie 1.1 van de app voor nodig, die binnenkort in de App Store komt.</p>
 <ul class="gets">
-<li style="--tint: linear-gradient(135deg, var(--ocean))"><h2>Windows</h2><p>Open het bestand. Het hulpprogramma installeert zichzelf en toont de code om te scannen.</p><span class="get">Beschikbaar zodra de app uitkomt</span><small>Windows 10 of 11. Windows kan waarschuwen voor een onbekende app: kies Meer informatie en dan Toch uitvoeren.</small></li>
-<li style="--tint: linear-gradient(135deg, var(--violet))"><h2>Mac</h2><p>Open het bestand en volg de installatie. Daarna verschijnt de code.</p><span class="get">Beschikbaar zodra de app uitkomt</span><small>macOS 12 of nieuwer, met Apple silicon of Intel.</small></li>
-<li style="--tint: linear-gradient(135deg, var(--sunset))"><h2>Linux</h2><p>Je installeert het in een terminal. De code verschijnt daar meteen.</p><span class="get">Beschikbaar zodra de app uitkomt</span><small>Voor Linux met systemd, zoals Ubuntu, Debian, Fedora en Raspberry Pi OS.</small></li>
+<li style="--tint: linear-gradient(135deg, var(--ocean))"><h2>Windows</h2><p>Open het bestand. Het hulpprogramma installeert zichzelf en toont de code om te scannen.</p><a class="get" href="https://github.com/joostiphone/2WakeOnLan-info/releases/latest/download/2WakeOnLan-Helper-Windows.exe">Download voor Windows</a><small>Windows 10 of 11. Windows kan waarschuwen voor een onbekende app: kies Meer informatie en dan Toch uitvoeren.</small></li>
+<li style="--tint: linear-gradient(135deg, var(--violet))"><h2>Mac</h2><p>Open het bestand en volg de installatie. Daarna verschijnt de code.</p><a class="get" href="https://github.com/joostiphone/2WakeOnLan-info/releases/latest/download/2WakeOnLan-Helper-Mac.pkg">Download voor Mac</a><small>macOS 12 of nieuwer, met Apple silicon of Intel. Weigert macOS het te openen? Ga naar Systeeminstellingen → Privacy en beveiliging en kies Open toch.</small></li>
+<li style="--tint: linear-gradient(135deg, var(--sunset))"><h2>Linux</h2><p>Je installeert het in een terminal. De code verschijnt daar meteen.</p><pre tabindex="0">curl -fLo wol-helper https://github.com/joostiphone/2WakeOnLan-info/releases/latest/download/2wakeonlan-helper-linux-$(uname -m)
+chmod +x wol-helper
+sudo ./wol-helper install</pre><small>Voor Linux met systemd, zoals Ubuntu, Debian, Fedora en Raspberry Pi OS.</small></li>
 </ul></div></section>
 <section class="finder"><div class="wrap row"><div class="text"><h2>Scan daarna de code met de app</h2><p class="lead">De code vult ook de naam, het MAC-adres en het IP-adres in. Je hoeft niets te typen.</p></div>
 <div class="steps">

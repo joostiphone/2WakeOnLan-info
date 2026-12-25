@@ -21,11 +21,13 @@
 <a href="off.html">Turn off</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="nl/off.html" hreflang="nl" lang="nl">Nederlands</a></nav>
 </div></div>
 <main id="main">
-<section><div class="wrap"><h1>Turn your computer off from your iPhone or iPad too</h1><p class="lead">Wake-on-LAN can only turn a computer on. Install this small, free helper on the computer, and the app can also shut it down, restart it or let it sleep.</p>
+<section><div class="wrap"><h1>Turn your computer off from your iPhone or iPad too</h1><p class="lead">Wake-on-LAN can only turn a computer on. Install this small, free helper on the computer, and the app can also shut it down, restart it or let it sleep. You need version 1.1 of the app, which is coming to the App Store.</p>
 <ul class="gets">
-<li style="--tint: linear-gradient(135deg, var(--ocean))"><h2>Windows</h2><p>Open the file. The helper installs itself and shows the code to scan.</p><span class="get">Available when the app is out</span><small>Windows 10 or 11. Windows may warn about an unknown app: choose More info, then Run anyway.</small></li>
-<li style="--tint: linear-gradient(135deg, var(--violet))"><h2>Mac</h2><p>Open the file and follow the installer. After that the code appears.</p><span class="get">Available when the app is out</span><small>macOS 12 or later, with Apple silicon or Intel.</small></li>
-<li style="--tint: linear-gradient(135deg, var(--sunset))"><h2>Linux</h2><p>You install it in a terminal. The code appears there right away.</p><span class="get">Available when the app is out</span><small>For Linux with systemd, such as Ubuntu, Debian, Fedora and Raspberry Pi OS.</small></li>
+<li style="--tint: linear-gradient(135deg, var(--ocean))"><h2>Windows</h2><p>Open the file. The helper installs itself and shows the code to scan.</p><a class="get" href="https://github.com/joostiphone/2WakeOnLan-info/releases/latest/download/2WakeOnLan-Helper-Windows.exe">Download for Windows</a><small>Windows 10 or 11. Windows may warn about an unknown app: choose More info, then Run anyway.</small></li>
+<li style="--tint: linear-gradient(135deg, var(--violet))"><h2>Mac</h2><p>Open the file and follow the installer. After that the code appears.</p><a class="get" href="https://github.com/joostiphone/2WakeOnLan-info/releases/latest/download/2WakeOnLan-Helper-Mac.pkg">Download for Mac</a><small>macOS 12 or later, with Apple silicon or Intel. Does macOS refuse to open it? Go to System Settings → Privacy & Security and choose Open Anyway.</small></li>
+<li style="--tint: linear-gradient(135deg, var(--sunset))"><h2>Linux</h2><p>You install it in a terminal. The code appears there right away.</p><pre tabindex="0">curl -fLo wol-helper https://github.com/joostiphone/2WakeOnLan-info/releases/latest/download/2wakeonlan-helper-linux-$(uname -m)
+chmod +x wol-helper
+sudo ./wol-helper install</pre><small>For Linux with systemd, such as Ubuntu, Debian, Fedora and Raspberry Pi OS.</small></li>
 </ul></div></section>
 <section class="finder"><div class="wrap row"><div class="text"><h2>Then scan the code with the app</h2><p class="lead">The code fills in the name, the MAC address and the IP address as well. Nothing to type.</p></div>
 <div class="steps">
