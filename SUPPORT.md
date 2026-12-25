@@ -23,6 +23,10 @@ Yes, with a computer at home that is always on: Home Assistant, a Raspberry Pi,
 a NAS, or a webhook in Homey or Node-RED. Set it up under Settings → Wake From
 Anywhere. For a Raspberry Pi there is also a [small helper program](helper/README.md).
 
+**Can I also turn a computer off?**
+Yes. Install the free [2WakeOnLan Helper](off.html) on that PC, Mac or Linux
+computer and scan its code with the app. It works at home and through a VPN.
+
 **How does the help per model work?**
 Open the Help tab, tap Help for Your Model and search
 for your motherboard, PC, NUC or server. Searching is free. Opening the steps of
@@ -58,6 +62,10 @@ Ja, met een computer thuis die altijd aanstaat: Home Assistant, een Raspberry
 Pi, een NAS, of een webhook in Homey of Node-RED. Stel dat in bij Instellingen →
 Overal vandaan wekken. Voor een Raspberry Pi is er ook een
 [klein hulpprogramma](helper/README.md).
+
+**Kan ik een computer ook uitzetten?**
+Ja. Installeer de gratis [2WakeOnLan Helper](off.html) op die pc, Mac of
+Linux-computer en scan de code met de app. Het werkt thuis en via een VPN.
 
 **Hoe werkt de hulp per model?**
 Open het tabblad Hulp, tik op Hulp voor jouw model en zoek

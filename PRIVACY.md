@@ -17,8 +17,12 @@ described below. Without that help the developer gets no data.
   also in iCloud Keychain, if you use that; it is encrypted end to end, so
   neither Apple nor we can read them. To wake a device, it sends the MAC address to that computer, and to a
   webhook also the name. Disconnect in the app's settings to delete them.
+- If you install the 2WakeOnLan Helper on a computer to turn it off, the app
+  keeps its key in your keychain in the same way. The app and the helper talk to
+  each other directly, on your own network or VPN. The helper sends nothing to
+  us or anyone else.
 - If you scan the addresses of a computer with the camera, your iPhone or iPad
-  reads the text itself. No picture is kept or sent.
+  reads the text or code itself. No picture is kept or sent.
 - You delete your devices by deleting them in the app.
 
 ## Help per model
@@ -71,6 +75,10 @@ gegevens.
   is end-to-end versleuteld, dus Apple en wij kunnen ze niet lezen. Om een apparaat te wekken stuurt de app het
   MAC-adres naar die computer, en naar een webhook ook de naam. Je wist ze door
   in de instellingen van de app de verbinding te verbreken.
+- Installeer je de 2WakeOnLan Helper op een computer om hem uit te zetten, dan
+  bewaart de app de sleutel daarvan op dezelfde manier in je sleutelhanger. De app
+  en het hulpprogramma praten rechtstreeks met elkaar, op je eigen netwerk of VPN.
+  Het hulpprogramma stuurt niets naar ons of anderen.
 - Scan je de adressen van een computer met de camera, dan leest je iPhone of iPad
   de tekst zelf. Er wordt geen foto bewaard of verstuurd.
 - Je verwijdert je apparaten door ze in de app te verwijderen.

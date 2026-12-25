@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2WakeOnLan Helper for Windows, Mac and Linux</title>
+<meta name="description" content="Turn on your PC, NAS or server with one tap: from the app, a widget, Control Center or Siri. Free, without ads or accounts.">
+<meta property="og:title" content="2WakeOnLan Helper for Windows, Mac and Linux">
+<meta property="og:description" content="Turn on your PC, NAS or server with one tap: from the app, a widget, Control Center or Siri. Free, without ads or accounts.">
+<meta property="og:image" content="https://joostiphone.github.io/2WakeOnLan-info/assets/share-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://joostiphone.github.io/2WakeOnLan-info/off.html">
+<link rel="alternate" hreflang="nl" href="https://joostiphone.github.io/2WakeOnLan-info/nl/off.html">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="paper">
+<a class="skip" href="#main">Skip to the content</a>
+<div class="night"><div class="wrap"><nav><a class="brand" href="./"><img src="assets/icon.png" width="38" height="38" alt=""><span>2WakeOnLan</span></a>
+<a href="off.html">Turn off</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="nl/off.html" hreflang="nl" lang="nl">Nederlands</a></nav>
+</div></div>
+<main id="main">
+<section><div class="wrap"><h1>Turn your computer off from your iPhone or iPad too</h1><p class="lead">Wake-on-LAN can only turn a computer on. Install this small, free helper on the computer, and the app can also shut it down, restart it or let it sleep.</p>
+<ul class="gets">
+<li style="--tint: linear-gradient(135deg, var(--ocean))"><h2>Windows</h2><p>Open the file. The helper installs itself and shows the code to scan.</p><span class="get">Available when the app is out</span><small>Windows 10 or 11. Windows may warn about an unknown app: choose More info, then Run anyway.</small></li>
+<li style="--tint: linear-gradient(135deg, var(--violet))"><h2>Mac</h2><p>Open the file and follow the installer. After that the code appears.</p><span class="get">Available when the app is out</span><small>macOS 12 or later, with Apple silicon or Intel.</small></li>
+<li style="--tint: linear-gradient(135deg, var(--sunset))"><h2>Linux</h2><p>You install it in a terminal. The code appears there right away.</p><span class="get">Available when the app is out</span><small>For Linux with systemd, such as Ubuntu, Debian, Fedora and Raspberry Pi OS.</small></li>
+</ul></div></section>
+<section class="finder"><div class="wrap row"><div class="text"><h2>Then scan the code with the app</h2><p class="lead">The code fills in the name, the MAC address and the IP address as well. Nothing to type.</p></div>
+<div class="steps">
+<div class="step"><span>1</span><div><h3>Get the code on your screen</h3><p>It appears after installing. Later you get it with the icon of the helper: next to the clock on Windows (often behind the arrow ^), in the menu bar on a Mac. Or with <code>sudo 2wakeonlan-helper pair</code> on Linux.</p></div></div>
+<div class="step"><span>2</span><div><h3>Scan it in 2WakeOnLan</h3><p>For a new computer: tap + and Scan With the Camera. Is it already in the app? Open it and tap Turn It Off From Here Too.</p></div></div>
+<div class="step"><span>3</span><div><h3>Turn it off when you like</h3><p>With the buttons at the device, by holding down its card, or with Siri. The app asks before it does.</p></div></div>
+</div></div></section>
+<section><div class="wrap ask"><h2 style="margin-bottom:1.5rem">Good to know</h2>
+<details open><summary>Can others turn my computer off?</summary><p>Only with the key in the code. The app signs every command with it, and each command works once. Keep the code to yourself. Did someone else see it? On Linux and Mac, run the helper with <code>new-code</code>; on Windows, remove the helper and install it again.</p></details>
+<details><summary>Does it work away from home?</summary><p>Yes, through a VPN to your home such as Tailscale. Do not open port 8710 on your router: the helper is made for your own network.</p></details>
+<details><summary>What does the helper send to you?</summary><p>Nothing. It only answers your iPhone or iPad, and connects to nobody.</p></details>
+<details><summary>The app says that the helper does not answer.</summary><p>Check that the computer is on, and that your iPhone or iPad is on the same network or the VPN. On Windows and Mac, installing opens the way through the firewall of the system. Do you use another firewall? Then allow incoming TCP port 8710.</p></details>
+<details><summary>How do I remove it?</summary><p>Windows: Settings → Apps → 2WakeOnLan Helper → Uninstall. Mac: run <code>sudo "/Library/Application Support/2WakeOnLan Helper/2wakeonlan-helper" uninstall</code> in Terminal. Linux: <code>sudo 2wakeonlan-helper uninstall</code>.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:hello@2secret.app">hello@2secret.app</a><a href="https://2secret.app">2Secret</a><a href="https://2drivescan.app">2DriveScan</a>
+<p>Apple, iPhone, iPad, Mac mini, Siri, iCloud and App Store are trademarks of Apple Inc. Other names belong to their owners. 2WakeOnLan is not connected to them.</p></div></footer>
+</body>
+</html>

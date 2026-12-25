@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2WakeOnLan Helper voor Windows, Mac en Linux</title>
+<meta name="description" content="Zet je pc, NAS of server aan met één tik: vanuit de app, een widget, het bedieningspaneel of Siri. Gratis, zonder advertenties of accounts.">
+<meta property="og:title" content="2WakeOnLan Helper voor Windows, Mac en Linux">
+<meta property="og:description" content="Zet je pc, NAS of server aan met één tik: vanuit de app, een widget, het bedieningspaneel of Siri. Gratis, zonder advertenties of accounts.">
+<meta property="og:image" content="https://joostiphone.github.io/2WakeOnLan-info/assets/share-nl.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://joostiphone.github.io/2WakeOnLan-info/off.html">
+<link rel="alternate" hreflang="nl" href="https://joostiphone.github.io/2WakeOnLan-info/nl/off.html">
+<link rel="icon" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="paper">
+<a class="skip" href="#main">Naar de inhoud</a>
+<div class="night"><div class="wrap"><nav><a class="brand" href="./"><img src="../assets/icon.png" width="38" height="38" alt=""><span>2WakeOnLan</span></a>
+<a href="off.html">Uitzetten</a><a href="support.html">Hulp</a><a href="privacy.html">Privacy</a><a href="../off.html" hreflang="en" lang="en">English</a></nav>
+</div></div>
+<main id="main">
+<section><div class="wrap"><h1>Zet je computer ook uit met je iPhone of iPad</h1><p class="lead">Wake-on-LAN kan een computer alleen aanzetten. Installeer dit kleine, gratis hulpprogramma op de computer, en de app kan hem ook uitzetten, opnieuw opstarten of laten slapen.</p>
+<ul class="gets">
+<li style="--tint: linear-gradient(135deg, var(--ocean))"><h2>Windows</h2><p>Open het bestand. Het hulpprogramma installeert zichzelf en toont de code om te scannen.</p><span class="get">Beschikbaar zodra de app uitkomt</span><small>Windows 10 of 11. Windows kan waarschuwen voor een onbekende app: kies Meer informatie en dan Toch uitvoeren.</small></li>
+<li style="--tint: linear-gradient(135deg, var(--violet))"><h2>Mac</h2><p>Open het bestand en volg de installatie. Daarna verschijnt de code.</p><span class="get">Beschikbaar zodra de app uitkomt</span><small>macOS 12 of nieuwer, met Apple silicon of Intel.</small></li>
+<li style="--tint: linear-gradient(135deg, var(--sunset))"><h2>Linux</h2><p>Je installeert het in een terminal. De code verschijnt daar meteen.</p><span class="get">Beschikbaar zodra de app uitkomt</span><small>Voor Linux met systemd, zoals Ubuntu, Debian, Fedora en Raspberry Pi OS.</small></li>
+</ul></div></section>
+<section class="finder"><div class="wrap row"><div class="text"><h2>Scan daarna de code met de app</h2><p class="lead">De code vult ook de naam, het MAC-adres en het IP-adres in. Je hoeft niets te typen.</p></div>
+<div class="steps">
+<div class="step"><span>1</span><div><h3>Zet de code op je scherm</h3><p>Die verschijnt na het installeren. Later open je hem met het pictogram van het hulpprogramma: naast de klok op Windows (vaak achter het pijltje ^), in de menubalk op een Mac. Of op Linux met <code>sudo 2wakeonlan-helper pair</code>.</p></div></div>
+<div class="step"><span>2</span><div><h3>Scan hem in 2WakeOnLan</h3><p>Nieuwe computer? Tik op + en op Scan met de camera. Staat hij al in de app? Open hem en tik op Ook vanaf hier uitzetten.</p></div></div>
+<div class="step"><span>3</span><div><h3>Zet hem uit wanneer je wilt</h3><p>Met de knoppen bij het apparaat, door de kaart ingedrukt te houden, of met Siri. De app vraagt het eerst nog even.</p></div></div>
+</div></div></section>
+<section><div class="wrap ask"><h2 style="margin-bottom:1.5rem">Goed om te weten</h2>
+<details open><summary>Kunnen anderen mijn computer uitzetten?</summary><p>Alleen met de sleutel in de code. De app ondertekent er elke opdracht mee, en elke opdracht werkt één keer. Houd de code voor jezelf. Heeft iemand anders hem gezien? Start het hulpprogramma op Linux en Mac met <code>new-code</code>; op Windows verwijder je het en installeer je het opnieuw.</p></details>
+<details><summary>Werkt het ook buitenshuis?</summary><p>Ja, via een VPN naar huis, zoals Tailscale. Zet poort 8710 niet open op je router: het hulpprogramma is gemaakt voor je eigen netwerk.</p></details>
+<details><summary>Wat stuurt het hulpprogramma naar jullie?</summary><p>Niets. Het antwoordt alleen je iPhone of iPad en maakt met niemand verbinding.</p></details>
+<details><summary>De app zegt dat het hulpprogramma niet antwoordt.</summary><p>Controleer of de computer aanstaat en of je iPhone of iPad op hetzelfde netwerk of de VPN zit. Op Windows en Mac regelt de installatie de firewall van het systeem. Gebruik je een andere firewall? Sta dan inkomend verkeer op TCP-poort 8710 toe.</p></details>
+<details><summary>Hoe verwijder ik het?</summary><p>Windows: Instellingen → Apps → 2WakeOnLan Helper → Verwijderen. Mac: voer in Terminal <code>sudo "/Library/Application Support/2WakeOnLan Helper/2wakeonlan-helper" uninstall</code> uit. Linux: <code>sudo 2wakeonlan-helper uninstall</code>.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap"><a href="support.html">Hulp</a><a href="privacy.html">Privacy</a><a href="mailto:hello@2secret.app">hello@2secret.app</a><a href="https://2secret.app/nl">2Secret</a><a href="https://2drivescan.app/nl">2DriveScan</a>
+<p>Apple, iPhone, iPad, Mac mini, Siri, iCloud en App Store zijn merken van Apple Inc. Andere namen zijn van hun eigenaren. 2WakeOnLan is niet aan hen verbonden.</p></div></footer>
+</body>
+</html>
