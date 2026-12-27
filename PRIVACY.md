@@ -19,8 +19,10 @@ described below. Without that help the developer gets no data.
   webhook also the name. Disconnect in the app's settings to delete them.
 - If you install the 2WakeOnLan Helper on a computer to turn it off, the app
   keeps its key in your keychain in the same way. The app and the helper talk to
-  each other directly, on your own network or VPN. The helper sends nothing to
-  us or anyone else.
+  each other directly, on your own network or VPN. The helper sends nothing about
+  you or your computer. Once a day it asks GitHub, where its files are, for a
+  new version; GitHub then sees your IP address. You can turn that off in the
+  menu of its icon.
 - If you scan the addresses of a computer with the camera, your iPhone or iPad
   reads the text or code itself. No picture is kept or sent.
 - You delete your devices by deleting them in the app.
@@ -78,7 +80,9 @@ gegevens.
 - Installeer je de 2WakeOnLan Helper op een computer om hem uit te zetten, dan
   bewaart de app de sleutel daarvan op dezelfde manier in je sleutelhanger. De app
   en het hulpprogramma praten rechtstreeks met elkaar, op je eigen netwerk of VPN.
-  Het hulpprogramma stuurt niets naar ons of anderen.
+  Het hulpprogramma verstuurt niets over jou of je computer. Eén keer per dag
+  vraagt het GitHub, waar de bestanden staan, om een nieuwe versie; GitHub ziet
+  dan je IP-adres. Je zet dat uit in het menu van het pictogram.
 - Scan je de adressen van een computer met de camera, dan leest je iPhone of iPad
   de tekst zelf. Er wordt geen foto bewaard of verstuurd.
 - Je verwijdert je apparaten door ze in de app te verwijderen.
