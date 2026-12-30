@@ -29,6 +29,13 @@ computer and scan its code with the app. It works at home and through a VPN.
 With Turn Off Later the computer does it by itself after the time you choose.
 That needs version 1.3.0 or later of the helper, which updates itself.
 
+**Can the computer turn off at the same time every day?**
+Yes, also on days of the week or on a day of the month. Click the icon of the
+helper on the computer and choose Turn Off at a Fixed Time. On Linux without a
+desktop: `sudo 2wakeonlan-helper schedule shutdown daily 23:00`. Five minutes
+before, you get a notice and can cancel it for that time. That needs version
+1.4.0 or later of the helper.
+
 **Can I wake several devices at once?**
 Yes. Tap + and choose Group. You wake a group with one tap, and also with a
 widget, in Control Center and with Siri.
@@ -83,6 +90,13 @@ Ja. Installeer de gratis [2WakeOnLan Helper](off.html) op die pc, Mac of
 Linux-computer en scan de code met de app. Het werkt thuis en via een VPN.
 Met Zet later uit doet de computer het vanzelf na de tijd die je kiest. Daarvoor
 is versie 1.3.0 of later van het hulpprogramma nodig; dat werkt zichzelf bij.
+
+**Kan de computer elke dag op dezelfde tijd uitgaan?**
+Ja, en ook op dagen van de week of op een dag van de maand. Klik op de computer
+op het pictogram van het hulpprogramma en kies Zet uit op een vaste tijd. Op
+Linux zonder bureaublad: `sudo 2wakeonlan-helper schedule shutdown daily 23:00`.
+Vijf minuten van tevoren krijg je een melding en kun je het voor die keer
+annuleren. Daarvoor is versie 1.4.0 of later van het hulpprogramma nodig.
 
 **Kan ik meerdere apparaten tegelijk wekken?**
 Ja. Tik op + en kies Groep. Een groep wek je met één tik, en ook met een widget,

@@ -33,6 +33,8 @@
 <p>Yes, with a computer at home that is always on: Home Assistant, a Raspberry Pi, a NAS, or a webhook in Homey or Node-RED. Set it up under Settings → Wake From Anywhere. For a Raspberry Pi there is also a <a href="https://github.com/joostiphone/2WakeOnLan-info/blob/main/helper/README.md">small helper program</a>.</p>
 <h3>Can I also turn a computer off?</h3>
 <p>Yes. Install the free <a href="off.html">2WakeOnLan Helper</a> on that PC, Mac or Linux computer and scan its code with the app. It works at home and through a VPN. With Turn Off Later the computer does it by itself after the time you choose. That needs version 1.3.0 or later of the helper, which updates itself.</p>
+<h3>Can the computer turn off at the same time every day?</h3>
+<p>Yes, also on days of the week or on a day of the month. Click the icon of the helper on the computer and choose Turn Off at a Fixed Time. On Linux without a desktop: <code>sudo 2wakeonlan-helper schedule shutdown daily 23:00</code>. Five minutes before, you get a notice and can cancel it for that time. That needs version 1.4.0 or later of the helper.</p>
 <h3>Can I wake several devices at once?</h3>
 <p>Yes. Tap + and choose Group. You wake a group with one tap, and also with a widget, in Control Center and with Siri.</p>
 <h3>The Dynamic Island or Lock Screen says to open the app.</h3>
