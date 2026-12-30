@@ -7,7 +7,7 @@ devices. Only the optional help per model uses our server; what that keeps is
 described below. Without that help the developer gets no data.
 
 - The devices you add (name, MAC address and any addresses), and how long they
-  took to start the last five times, are saved on your iPhone or iPad. With iCloud sync on, they are also in your own iCloud
+  took to start the last five times, and your groups, are saved on your iPhone or iPad. With iCloud sync on, they are also in your own iCloud
   account. You can turn sync off in the app's settings.
 - The app sends wake-up signals to the network you are on and to the addresses
   you enter, and connects to those addresses to see whether a device is on.
@@ -23,6 +23,10 @@ described below. Without that help the developer gets no data.
   you or your computer. Once a day it asks GitHub, where its files are, for a
   new version; GitHub then sees your IP address. You can turn that off in the
   menu of its icon.
+- While a device starts, its name can be on your Lock Screen and in the Dynamic
+  Island. You can turn that off in Settings → 2WakeOnLan → Live Activities. What you
+  let the app open after waking is saved with the device; the app or website that
+  opens gets the address you filled in.
 - If you scan the addresses of a computer with the camera, your iPhone or iPad
   reads the text or code itself. No picture is kept or sent.
 - You delete your devices by deleting them in the app.
@@ -64,7 +68,7 @@ hieronder staat wat die bewaart. Zonder die hulp krijgt de ontwikkelaar geen
 gegevens.
 
 - De apparaten die je toevoegt (naam, MAC-adres en eventuele adressen), en
-  hoelang ze de laatste vijf keer nodig hadden om te starten, worden bewaard op je iPhone of iPad. Als iCloud-synchronisatie aanstaat, staan ze ook
+  hoelang ze de laatste vijf keer nodig hadden om te starten, en je groepen worden bewaard op je iPhone of iPad. Als iCloud-synchronisatie aanstaat, staan ze ook
   in je eigen iCloud-account. Je kunt synchronisatie uitzetten in de instellingen
   van de app.
 - De app stuurt weksignalen naar het netwerk waarop je zit en naar de adressen
@@ -83,6 +87,10 @@ gegevens.
   Het hulpprogramma verstuurt niets over jou of je computer. Eén keer per dag
   vraagt het GitHub, waar de bestanden staan, om een nieuwe versie; GitHub ziet
   dan je IP-adres. Je zet dat uit in het menu van het pictogram.
+- Terwijl een apparaat opstart, kan de naam op je toegangsscherm en in het Dynamic
+  Island staan. Dat kun je uitzetten bij Instellingen → 2WakeOnLan → Live activiteiten.
+  Wat de app na het wekken opent, wordt bij het apparaat bewaard; de app of website
+  die opent, krijgt het adres dat je hebt ingevuld.
 - Scan je de adressen van een computer met de camera, dan leest je iPhone of iPad
   de tekst zelf. Er wordt geen foto bewaard of verstuurd.
 - Je verwijdert je apparaten door ze in de app te verwijderen.

@@ -26,6 +26,21 @@ Anywhere. For a Raspberry Pi there is also a [small helper program](helper/READM
 **Can I also turn a computer off?**
 Yes. Install the free [2WakeOnLan Helper](off.html) on that PC, Mac or Linux
 computer and scan its code with the app. It works at home and through a VPN.
+With Turn Off Later the computer does it by itself after the time you choose.
+That needs version 1.3.0 or later of the helper, which updates itself.
+
+**Can I wake several devices at once?**
+Yes. Tap + and choose Group. You wake a group with one tap, and also with a
+widget, in Control Center and with Siri.
+
+**The Dynamic Island or Lock Screen says to open the app.**
+iOS lets an app check for only a short while in the background. Open 2WakeOnLan
+to see at once whether the device is on.
+
+**How do I open Moonlight, Plex or another app after waking?**
+Make a shortcut with the action Open App in Apple's Shortcuts app. Then edit the
+device in 2WakeOnLan, choose Shortcut under After Waking and enter its name. For
+a web page or Remote Desktop you need no shortcut.
 
 **How does the help per model work?**
 Open the Help tab, tap Help for Your Model and search
@@ -66,6 +81,21 @@ Overal vandaan wekken. Voor een Raspberry Pi is er ook een
 **Kan ik een computer ook uitzetten?**
 Ja. Installeer de gratis [2WakeOnLan Helper](off.html) op die pc, Mac of
 Linux-computer en scan de code met de app. Het werkt thuis en via een VPN.
+Met Zet later uit doet de computer het vanzelf na de tijd die je kiest. Daarvoor
+is versie 1.3.0 of later van het hulpprogramma nodig; dat werkt zichzelf bij.
+
+**Kan ik meerdere apparaten tegelijk wekken?**
+Ja. Tik op + en kies Groep. Een groep wek je met één tik, en ook met een widget,
+in het bedieningspaneel en met Siri.
+
+**In het Dynamic Island of op het toegangsscherm staat dat ik de app moet openen.**
+iOS laat een app op de achtergrond maar kort controleren. Open 2WakeOnLan om
+meteen te zien of het apparaat aan is.
+
+**Hoe open ik Moonlight, Plex of een andere app na het wekken?**
+Maak in de app Opdrachten van Apple een opdracht met de taak Open app. Wijzig
+daarna het apparaat in 2WakeOnLan, kies bij Na het wekken voor Opdracht en vul
+de naam in. Voor een webpagina of extern bureaublad heb je geen opdracht nodig.
 
 **Hoe werkt de hulp per model?**
 Open het tabblad Hulp, tik op Hulp voor jouw model en zoek
