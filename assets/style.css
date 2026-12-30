@@ -65,6 +65,8 @@ section { padding-block: clamp(4rem, 9vw, 7.5rem); }
 section > .wrap > .lead, .text .lead { margin-top: 1.1rem; font-size: 1.2rem; color: var(--soft); max-width: 40rem; }
 .row { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 7vw, 6rem); align-items: center; }
 .row.flip .text { order: 2; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 2rem; max-width: 860px; margin: 2.5rem auto 0; }
+.shots figure { margin: 0; } .shots img { width: 100%; border-radius: 28px; box-shadow: 0 40px 80px -30px #1b174d80; } .shots figcaption { margin-top: 1rem; text-align: center; font-weight: 700; }
 .phone { width: min(320px, 82%); margin-inline: auto; border-radius: 50px; border: 9px solid #0d0e1a; box-shadow: 0 0 0 1.5px #5a5e7c, 0 40px 80px -30px #1b174d80; overflow: hidden; background: #0d0e1a; }
 .places { list-style: none; margin: 3rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
 .places li { border-radius: 28px; padding: 1.4rem; color: #fff; min-height: 13rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; }
